@@ -1,79 +1,99 @@
-# Intern Recruitment Platform
+# 🎓 Intern Recruitment Platform
 
-This project is aimed at creating a web application to facilitate the intern recruitment process by allowing candidates to take technical tests online. 
+A full-stack web application designed to **streamline the intern recruitment process**.  
+It allows candidates to take technical tests online while enabling admins to manage tests, questions, candidates, and results with ease.
 
-## Technologies Used
+---
 
-- Frontend: React.js, Material-UI, Redux, Redux Saga
-- Backend: Spring Boot
-- Database: MySQL
-  
-## Features
+## 🚀 Features
+- **Authentication:** Secure admin login.  
+- **Dashboard:** Overview of key recruitment metrics and statistics.  
+- **Test Management:** Create, edit, and delete tests of various levels and types.  
+- **Question Management:** Add, edit, and remove test questions.  
+- **Candidate Management:** Manage candidate lists with CRUD operations.  
+- **Quiz Creation:** Assemble tests into quizzes for evaluation.  
+- **Email Integration:** Send test invitations and acceptance emails directly to candidates.  
+- **Result Tracking:** Monitor candidate performance with detailed scores and leaderboards.  
 
-- **Authentication**: Login for admins.
-- **Dashboard**: Overview of key metrics and statistics.
-- **Test Management**: Create, edit, and delete tests with various levels and types.
-- **Question Management**: Add, edit, and delete questions for tests.
-- **Liste Management**: edit, and delete candidates.
-- **Quiz Creation**: Compile tests into quizzes for candidate evaluation.
-- **Email Sending**: Send test links to candidates via email.
-- **Result Tracking**: View and analyze candidate test results, including score details and leaderboards.
-- **Acceptance Email**: Send acceptance emails to candidates based on their test scores.
+---
 
-## Getting Started
+## 🛠️ Tech Stack
+- **Frontend:** React.js, Material-UI, Redux, Redux-Saga  
+- **Backend:** Spring Boot  
+- **Database:** MySQL  
 
-To get a local copy up and running follow these simple steps:
+---
+
+## ⚙️ Getting Started
 
 ### Prerequisites
-
-- Node.js and npm installed
-- Java Development Kit (JDK)
-- MySQL database
+- Node.js & npm  
+- JDK (Java Development Kit)  
+- MySQL  
 
 ### Installation
-
-1. Clone the repo
-   ```sh
+1. **Clone the repo**
+   ```bash
    git clone https://github.com/Riane-mohammed/Intern-Recruitment-Platform
-   ```
-2. Install NPM packages for frontend
-   ```sh
+
+
+2. **Frontend setup**
+
+   ```bash
    cd frontend
    npm install
    ```
-3. Install dependencies for backend (using Maven for Spring Boot)
-   ```sh
+
+3. **Backend setup**
+
+   ```bash
    cd backend
    mvn install
    ```
-4. Configure your MySQL database settings in `application.properties` for backend
 
-5. Start the backend server
-   ```sh
-   mvn spring-boot:run
-   ```
-6. Start the frontend development server
-   ```sh
-   npm start
-   ```
-7. Open your browser and navigate to `http://localhost:3000` to view the app
+4. **Database configuration**
+   Update `application.properties` with your MySQL credentials.
 
-## Usage
+5. **Run the app**
 
-- Login as admin to access the dashboard and manage tests, questions, candidates, and quizzes.
-- Create tests, add questions, compile quizzes, and send test links to candidates.
-- View candidate results and send acceptance emails based on scores.
+   * Start backend:
 
-## Contributing
+     ```bash
+     mvn spring-boot:run
+     ```
+   * Start frontend:
 
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+     ```bash
+     npm start
+     ```
+   * Open: [http://localhost:3000](http://localhost:3000)
 
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
+---
+
+## 📖 Usage
+
+* Log in as an admin to access the dashboard.
+* Create tests, add questions, and compile them into quizzes.
+* Send quiz invitations via email to candidates.
+* Track candidate results and send acceptance emails automatically.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the project
+2. Create a feature branch (`git checkout -b feature/YourFeature`)
+3. Commit your changes (`git commit -m 'Add new feature'`)
+4. Push to your branch (`git push origin feature/YourFeature`)
 5. Open a Pull Request
 
-## Contact
+---
 
-Project Link: [https://github.com/Riane-mohammed/Intern-Recruitment-Platform](https://github.com/Riane-mohammed/Intern-Recruitment-Platform)
+## 📬 Contact
+
+🔗 Project Repo: [Intern-Recruitment-Platform](https://github.com/mohammed-riane/Intern-Recruitment-Platform)
+
+👉 Do you want me to also make a **short one-liner tagline** (like for GitHub repo description under the title) the same way we did for MelodyStream?
+```
