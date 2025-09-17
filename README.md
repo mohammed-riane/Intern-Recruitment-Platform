@@ -94,6 +94,3 @@ Contributions are welcome!
 ## 📬 Contact
 
 🔗 Project Repo: [Intern-Recruitment-Platform](https://github.com/mohammed-riane/Intern-Recruitment-Platform)
-
-👉 Do you want me to also make a **short one-liner tagline** (like for GitHub repo description under the title) the same way we did for MelodyStream?
-```
